@@ -1,0 +1,2 @@
+# Kantor Jon Boone Native Kotlin
+Pratinjau aplikasi Android 10 Native Kotlin + OpenGL ES 2.0. Ini hanya pratinjau 3D, belum mengintegrasikan chat Muse atau sinkronisasi asli. Workflow GitHub Actions menghasilkan APK debug untuk pengujian.
